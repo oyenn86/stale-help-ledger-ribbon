@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stale Help Ledger</title>
+<style>
+  body { font-family: Georgia, serif; background: #f7f3ea; color: #22201b; margin: 0; padding: 36px 20px; }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 32px; margin: 0 0 4px; letter-spacing: .5px; }
+  .tag { font-size: 18px; font-style: italic; color: #6b5d3f; margin: 0 0 16px; }
+  p { font-size: 15px; line-height: 1.5; }
+  .price { font-weight: bold; background: #22201b; color: #f7f3ea; padding: 3px 10px; border-radius: 5px; white-space: nowrap; }
+  table { width: 100%; border-collapse: collapse; background: #fffdf7; border: 1px solid #d8cfb8; margin: 14px 0 18px; }
+  th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: 1.2px; color: #6b5d3f; padding: 10px 12px 4px; }
+  td { font-size: 15px; padding: 4px 12px 12px; vertical-align: top; }
+  .stale { color: #c0392b; text-decoration: line-through; }
+  .fixed { color: #1e6b3a; font-weight: bold; }
+  .note { color: #55503f; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Stale Help Ledger</h1>
+  <p class="tag">Your release changed. Your help pages did not.</p>
+  <p>For support leads at small B2B software firms shipping monthly. We compare each
+  release note against up to 200 help pages and return every page the release made
+  wrong, with the exact sentence to replace the stale one. <span class="price">$79 per release</span>
+  No subscription.</p>
+  <p>One row of the work, an example, not a customer:</p>
+  <table>
+    <tr><th>Release says</th><th>Help page still says</th><th>We return</th></tr>
+    <tr>
+      <td>&ldquo;Exports now hold 10,000 rows.&rdquo;</td>
+      <td class="stale">&ldquo;Exports hold up to 1,000 rows.&rdquo;</td>
+      <td class="fixed">Replace with: &ldquo;Exports hold up to 10,000 rows.&rdquo;</td>
+    </tr>
+  </table>
+  <p>You give the release notes and the addresses of your help pages. Within one
+  working day you get back a dated table like that row: page, stale sentence,
+  replacement sentence. Nothing stale? You still get the checked list, and pay half.</p>
+  <p class="note">Contradictions only: we do not rewrite your docs or invent features.
+  Anything a release note leaves unclear comes back marked as a question, not a correction.</p>
+</main>
+</body>
+</html>
