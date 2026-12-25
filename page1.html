@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stale Help Ledger</title>
+<style>
+  body { font-family: Georgia, serif; background: #f7f3ea; color: #22201b; margin: 0; padding: 40px 20px; }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 34px; margin: 0 0 4px; letter-spacing: .5px; }
+  .tag { font-size: 19px; font-style: italic; color: #6b5d3f; margin: 0 0 22px; }
+  p { font-size: 16px; line-height: 1.55; }
+  .price { font-size: 22px; font-weight: bold; background: #22201b; color: #f7f3ea; display: inline-block; padding: 8px 16px; border-radius: 6px; }
+  .cols { display: flex; gap: 18px; margin: 22px 0; }
+  .col { flex: 1; background: #fffdf7; border: 1px solid #d8cfb8; border-radius: 8px; padding: 14px 16px; }
+  .col h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 8px; color: #6b5d3f; }
+  .col p { margin: 0; font-size: 15px; }
+  .note { color: #55503f; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <svg width="52" height="40" viewBox="0 0 52 40" aria-hidden="true">
+    <rect x="2" y="4" width="34" height="32" rx="3" fill="#fffdf7" stroke="#6b5d3f" stroke-width="2"/>
+    <line x1="8" y1="13" x2="30" y2="13" stroke="#b9ab84" stroke-width="3"/>
+    <line x1="8" y1="21" x2="30" y2="21" stroke="#c0392b" stroke-width="3"/>
+    <line x1="8" y1="29" x2="24" y2="29" stroke="#b9ab84" stroke-width="3"/>
+    <circle cx="41" cy="29" r="9" fill="none" stroke="#22201b" stroke-width="3"/>
+    <line x1="47" y1="35" x2="51" y2="39" stroke="#22201b" stroke-width="3"/>
+  </svg>
+  <h1>Stale Help Ledger</h1>
+  <p class="tag">Your release changed. Your help pages did not.</p>
+  <p>For support leads at small B2B software firms shipping monthly: we compare each
+  release note against up to 200 of your help pages and return every page the release
+  just made wrong, with the exact sentence to replace the stale one.</p>
+  <p class="price">$79 per release. No subscription.</p>
+  <div class="cols">
+    <div class="col">
+      <h2>You give</h2>
+      <p>The release notes, and the addresses of your help pages.</p>
+    </div>
+    <div class="col">
+      <h2>You get back</h2>
+      <p>Within one working day, a dated table: page, stale sentence, replacement sentence.
+      Nothing stale? You still get the checked list, and pay half.</p>
+    </div>
+  </div>
+  <p class="note">We flag contradictions only. We do not rewrite your docs, invent
+  features, or guess what a release note meant: anything unclear is marked as a
+  question, not a correction.</p>
+</main>
+</body>
+</html>
